@@ -31,7 +31,10 @@ yarn-error.*
 *.pem
 
 # local env files
-.env*.local
+# .env.example stays tracked; real env files do not
+.env
+.env.*
+!.env.example
 
 # typescript
 *.tsbuildinfo
